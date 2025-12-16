@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <title>YUN ILLUSTRATION｜聯絡方式</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600&family=Noto+Serif+JP:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon.png" type="image/png">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo-block">
+      <a href="index.html" class="logo-mark" aria-label="回到首頁">
+        <img src="favicon.png" alt="YUN logo" class="logo-icon">
+      </a>
+      <div>
+        <div class="logo-text-main">YUN ILLUSTRATION</div>
+        <div class="logo-text-sub">CONTACT</div>
+      </div>
+    </div>
+
+    <button class="nav-toggle" aria-label="切換選單">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="site-nav">
+      <ul class="nav-list">
+        <li><a href="index.html" class="nav-link">首頁</a></li>
+        <li><a href="about.html" class="nav-link">關於我</a></li>
+        <li><a href="works.html" class="nav-link">作品＆價目</a></li>
+        <li><a href="contact.html" class="nav-link">聯絡方式</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="page-wrapper">
+  <section class="card">
+    <h1 class="card-title">聯絡方式 <small>Contact</small></h1>
+    <p class="card-desc">
+      有委託、合作或單純想聊創作，都可以透過下面的方式找到我。<br>
+      這頁主要展示表單排版與 RWD，不一定要真的開放使用。
+    </p>
+
+    <div class="contact-grid">
+      <div class="contact-block">
+        <h3>社群平台</h3>
+        <ul class="contact-list">
+          <li>Instagram：<a href="#" target="_blank">@your_ig</a></li>
+          <li>Threads：<a href="#" target="_blank">@your_threads</a></li>
+          <li>Facebook 粉專：<a href="#" target="_blank">Yun Illustration</a></li>
+        </ul>
+      </div>
+
+      <div class="contact-block">
+        <h3>Email / 表單</h3>
+        <p>yourmail@example.com</p>
+        <p class="contact-note">
+          下面是示範用表單，期末只要排版好、欄位清楚，就能展示你有做前端表單。
+        </p>
+
+        <form class="contact-form">
+          <div class="form-row">
+            <label for="name">稱呼</label>
+            <input id="name" type="text" placeholder="怎麼稱呼你？">
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input id="email" type="email" placeholder="yourmail@example.com">
+          </div>
+          <div class="form-row">
+            <label for="type">詢問類型</label>
+            <select id="type">
+              <option>一般問題</option>
+              <option>插畫委託</option>
+              <option>合作邀約</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="message">內容</label>
+            <textarea id="message" rows="4" placeholder="簡單說說你想問的事情。"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">送出（示意）</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<button class="back-to-top" aria-label="回到頂部">↑</button>
+<script src="main.js"></script>
+</body>
+</html>
